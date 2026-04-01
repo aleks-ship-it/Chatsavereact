@@ -1,0 +1,5 @@
+Windows Registry Editor Version 5.00
+
+[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Session Manager\Environment]
+"JAVA_HOME"="C:\\Program Files (x86)\\Android\\openjdk\\jdk-17.0.8.101-hotspot"
+"ANDROID_HOME"="C:\\Program Files (x86)\\Android\\android-sdk"
